@@ -1,4 +1,4 @@
-# FlClash机场订阅推荐 | 19.9M/S，Clash节点/SSR节点/Singbox节点/Shadowrocket节点/V2ray节点免费节点链接地址分享  更新时间 2026-12-06 10:24:11
+# FlClash机场订阅推荐 | 20M/S，Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/SSR节点免费节点链接地址分享  更新时间 2026-12-13 10:26:18
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://flclashnode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://flclashnode.github.io/uploads/2026/12/0-20261206.yaml
-- https://flclashnode.github.io/uploads/2026/12/1-20261206.yaml
-- https://flclashnode.github.io/uploads/2026/12/2-20261206.yaml
-- https://flclashnode.github.io/uploads/2026/12/3-20261206.yaml
-- https://flclashnode.github.io/uploads/2026/12/4-20261206.yaml
+- https://flclashnode.github.io/uploads/2026/12/0-20261213.yaml
+- https://flclashnode.github.io/uploads/2026/12/1-20261213.yaml
+- https://flclashnode.github.io/uploads/2026/12/2-20261213.yaml
+- https://flclashnode.github.io/uploads/2026/12/3-20261213.yaml
+- https://flclashnode.github.io/uploads/2026/12/4-20261213.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://flclashnode.github.io/uploads/2026/12/0-20261206.txt
-- https://flclashnode.github.io/uploads/2026/12/1-20261206.txt
-- https://flclashnode.github.io/uploads/2026/12/2-20261206.txt
-- https://flclashnode.github.io/uploads/2026/12/3-20261206.txt
-- https://flclashnode.github.io/uploads/2026/12/4-20261206.txt
+- https://flclashnode.github.io/uploads/2026/12/0-20261213.txt
+- https://flclashnode.github.io/uploads/2026/12/1-20261213.txt
+- https://flclashnode.github.io/uploads/2026/12/2-20261213.txt
+- https://flclashnode.github.io/uploads/2026/12/3-20261213.txt
+- https://flclashnode.github.io/uploads/2026/12/4-20261213.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://flclashnode.github.io/uploads/2026/12/20261206.json
+- https://flclashnode.github.io/uploads/2026/12/20261213.json
 
 ## 更多Clash节点订阅 ：
 
